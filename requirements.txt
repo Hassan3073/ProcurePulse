@@ -10,4 +10,5 @@ statsmodels
 joblib
 torch
 pytest
+altair
 streamlit>=1.46

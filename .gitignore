@@ -9,12 +9,15 @@ __pycache__/
 scratch/
 
 # Data is never uploaded to GitHub; the scripts in data_scripts/ recreate it
+data/*.csv
 data/raw/*
 data/processed/*
 data_scripts/logs/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data_scripts/logs/.gitkeep
+
+*.zip
 
 # LaTeX build files
 report/*.aux
