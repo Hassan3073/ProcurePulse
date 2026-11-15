@@ -30,7 +30,7 @@ Raw commodity prices and macroeconomic signals cannot be supplied directly to ma
   \label{tab:features_taxonomy}
 \end{table}
 
-We emphasize that \texttt{gold\_5d\_ahead} and \texttt{direction\_5d} are forward-looking prediction targets and are never included as model inputs. Constructing the rolling windows and forward targets reduces the dataset from 4,225 to 4,190 rows: 30 leading rows are lost to the 30-day rolling windows and lags, and 5 trailing rows are dropped because they have no 5-day-ahead future price. The resulting dataset contains 29 columns, including the binary \texttt{is\_outlier} flag.
+We emphasize that \texttt{gold\_5d\_ahead} and \texttt{direction\_5d} are forward-looking prediction targets and are never included as model inputs. Constructing the rolling windows and forward targets reduces the dataset from 4,226 to 4,191 rows: 30 leading rows are lost to the 30-day rolling windows and lags, and 5 trailing rows are dropped because they have no 5-day-ahead future price. The resulting dataset contains 29 columns, including the binary \texttt{is\_outlier} flag.
 
 \subsection{Calendar Encoding and Categoricals}
 
@@ -49,7 +49,7 @@ To evaluate model generalisation in a time-series setting, we partition the data
     \midrule
     Train & 2010-02-17 to 2021-12-31 & 2,988 & 54.25\% \\
     Validation & 2022-01-03 to 2023-12-29 & 502 & 51.79\% \\
-    Test & 2024-01-02 to 2026-10-13 & 700 & 60.86\% \\
+    Test & 2024-01-02 to 2026-10-14 & 701 & 60.91\% \\
     \bottomrule
   \end{tabular}
   \caption{Chronological train, validation, and test partitions.}
@@ -86,7 +86,7 @@ Figure~\ref{fig:correlation_heatmap} displays the correlation matrix of daily pe
 \end{figure}
 
 \paragraph{Target class balance.}
-Figure~\ref{fig:class_distribution} plots target label frequencies across the chronological partitions. In the training split, 1,621 days were classified as Up (54.3\%) and 1,367 as Down or Flat. In the validation split, 260 days were Up (51.8\%) and 242 Down. In the out-of-sample test split, 426 days were Up (60.9\%) and 274 Down. The target remains roughly balanced across train and validation, with a moderate upward shift in the test period reflecting recent market appreciation.
+Figure~\ref{fig:class_distribution} plots target label frequencies across the chronological partitions. In the training split, 1,621 days were classified as Up (54.3\%) and 1,367 as Down or Flat. In the validation split, 260 days were Up (51.8\%) and 242 Down. In the out-of-sample test split, 427 days were Up (60.9\%) and 274 Down. The target remains roughly balanced across train and validation, with a moderate upward shift in the test period reflecting recent market appreciation.
 
 \begin{figure}[H]
   \centering

@@ -19,18 +19,18 @@ Table~\ref{tab:cleaning_summary} outlines the sequence of cleaning operations, t
     \midrule
     Duplicate dates & Keep last observation & 0 & 0 \\
     Missing CPI (monthly, dated the 1st) & Forward-fill & 4,100 & 0 \\
-    Non-trading days (all four metals missing) & Drop rows & 4,300 & 4,225 rows \\
+    Non-trading days (all four metals missing) & Drop rows & 4,300 & 4,226 rows \\
     Short gaps in single series & Time interpolation, limit 3 consecutive trading days, inside only & 10 & 0 \\
     Remaining missing & Dropna & 0 rows removed & 0 \\
     Non-positive prices & Set NaN then time-interpolate & 1 value (WTI) & 0 \\
-    Outlier days ($3\times\text{IQR}$ on daily returns) & Flagged via \texttt{is\_outlier}, not deleted & 129 days flagged & 4,225 \\
+    Outlier days ($3\times\text{IQR}$ on daily returns) & Flagged via \texttt{is\_outlier}, not deleted & 129 days flagged & 4,226 \\
     \bottomrule
   \end{tabular}
   \caption{Data cleaning pipeline summary showing the resolution method and effect of each sequential step.}
   \label{tab:cleaning_summary}
 \end{table}
 
-The individual outlier counts detected across the price series are 31 for gold, 57 for silver, 12 for copper, 24 for platinum, 6 for the US Dollar Index (\texttt{dxy}), and 45 for WTI crude oil (\texttt{wti}). Across the entire series, 129 days are flagged as containing an outlier in at least one asset, representing about 3.0\% of the 4,225 trading days.
+The individual outlier counts detected across the price series are 31 for gold, 57 for silver, 12 for copper, 24 for platinum, 6 for the US Dollar Index (\texttt{dxy}), and 45 for WTI crude oil (\texttt{wti}). Across the entire series, 129 days are flagged as containing an outlier in at least one asset, representing about 3.0\% of the 4,226 trading days.
 
 \subsection{Methodological Justifications}
 
