@@ -180,7 +180,9 @@ The app needs two things that are not in Git:
 
 ---
 
-## 🔧 How the pipeline works
+<a id="-how-the-pipeline-works"></a>
+
+## 🔧 Deliverable 1: How the pipeline works
 
 ```mermaid
 flowchart LR
@@ -197,8 +199,8 @@ flowchart LR
 | Step | Output | Result |
 |---|---|---|
 | **Collect & merge** | `data/raw/merged_raw.csv` | 4,300 rows × 8 columns, gaps left empty on purpose |
-| **Clean** | `data/processed/cleaned.csv` | 4,225 trading days, no missing values, 129 extreme days flagged |
-| **Features** | `features_train.csv` · `features_val.csv` · `features_test.csv` · `scaler.joblib` | Train 2010–2021 (2,988) · Validation 2022–2023 (502) · Test 2024–2026 (700) |
+| **Clean** | `data/processed/cleaned.csv` | 4,226 trading days, no missing values, 129 extreme days flagged |
+| **Features** | `features_train.csv` · `features_val.csv` · `features_test.csv` · `scaler.joblib` | Train 2010–2021 (2,988) · Validation 2022–2023 (502) · Test 2024–2026 (701) |
 | **Charts** | `report/figures/raw/` · `report/figures/eda/` | 4 raw-data charts + 7 EDA charts |
 | **Logs** | `data_scripts/logs/` | Row counts, date ranges and missing values for every step |
 
